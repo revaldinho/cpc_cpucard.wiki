@@ -13,11 +13,11 @@ The project has been built and tested. All code is open sourced and made availab
 
 Before using the card you need to open up the computer and remove the Z80 CPU from the motherboard. The CPU can be relocated to the ZIF socket then and the computer powered up as normal.
 
-##Connection to the CPC
+## Connection to the CPC
 
 The board has a 50 way box header connection compatible with all modern expansion boards (e.g. see my other projects) or can be directly plugged into an IDC connector on a ribbon cable connected to the CPC edge connector.
 
-##Board Features and Options
+## Board Features and Options
 
 The board has a number of features provided for experimentation with different CPU types.
 
