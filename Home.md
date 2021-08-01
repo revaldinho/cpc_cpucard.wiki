@@ -53,7 +53,7 @@ The value of the current limiting resistors can be changed: 330ohm is the sugges
 
 ### Local Pull-Up resistors
 
-There are already pull-ups on the motherboard for the active low control inputs to the CPU on the motherboard. The external card provides additional local pull-ups for these signals in case of noise/crosstalk issues due to the remote location of the CPU. (There are very few ground wires in the ribbon cable connection to the expansion board for example, so signals travel for some distance in close proximity.) 
+There are already pull-ups on the motherboard for the active low control inputs close to the original CPU socket. The external card provides additional local pull-ups for these signals in case of noise/crosstalk issues due to the remote location of the CPU. (There are very few ground wires in the ribbon cable connection to the expansion board for example, so signals travel for some distance in close proximity.) 
 
 The local pull-ups should have relatively high values  - 100Kohms is the suggested starting point.
 
