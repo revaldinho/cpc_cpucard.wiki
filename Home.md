@@ -32,7 +32,7 @@ The 4 pin DIP switch DIP_1 chooses between the clock conditioning options
 * DIP2 - ON selects a slightly delayed clock after passing through a schmitt trigger circuit 
 * DIP1 - ON selects a clock with a delayed rising edge to improve glitch rejection further
 
-One and only one of DIP2,3 or 4 should be switched ON at any time. 
+One and only one of DIP 1,2 or 3 should be switched ON at any time. 
 
 DIP4 can be used in conjunction with any of the other settings.
 
