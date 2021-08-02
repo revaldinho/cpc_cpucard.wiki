@@ -81,10 +81,11 @@ A fully labelled 40 pin header is provided at the top of the board for easy conn
 
 ## Construction Notes
 
+PCBs for this card can be bought directly from SeeedStudio in packs of 10 for around £15 (including postage) via my [SeeedStudio Fusion Gallery Pages](https://www.seeedstudio.com/Amstrad-CPC-External-CPU-Card-g-1339430). 
+
 ### Component Placement 
 
 ![Component Placement](https://github.com/revaldinho/cpc_cpucard/blob/main/doc/cpc_cpucard_component.png)
-
 
 ### Component Values
 
