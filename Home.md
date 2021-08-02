@@ -5,13 +5,13 @@ This is a card for test and development work on the Amstrad CPC computer. The ca
 
 The card is intended for development of an alternative FPGA-based CPC processor using existing dev boards, to add performance and additional features while remaining fully Z80 and CPC software compatible.
 
-As a secondary purpose, the external ZIF socket makes it much easier to swap out the CPU for application testing of old Z80 ICs using the CPC.
+As a secondary purpose, the external ZIF socket makes it easy to swap out the CPU for application testing of old Z80 ICs using the CPC.
 
 The project has been built and tested. All code is open sourced and made available under the [GPL 3.0 license](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
 ## Using the Card
 
-Before using the card you need to open up the computer and remove the Z80 CPU from the motherboard. The CPU can be relocated to the ZIF socket then and the computer powered up as normal.
+Before using the card you need to open up the computer and remove the Z80 CPU from the motherboard. The CPU can be relocated to the ZIF socket and the computer powered up as normal.
 
 ## Connection to the CPC
 
@@ -19,7 +19,13 @@ The board has a 50 way box header connection compatible with all modern expansio
 
 ## Board Features and Options
 
-The board has a number of features provided for experimentation with different CPU types.
+The board has a number of features provided for experimentation with different CPU types:
+
+* clock conditioning options including a low pass filter and various Schmitt Trigger paths
+* switchable current limiting resistors on key paths to improve compatibility of CPC 464/664 RAM cards
+* a fully labelled 40 pin header for connecting logic analyzers or oscilloscopes
+* link pins for CPU current measurement or alternative power supply
+* a system reset button
 
 ### Clock conditioning
 
