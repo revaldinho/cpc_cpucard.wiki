@@ -1,6 +1,8 @@
 # Amstrad CPC External CPU Card
 An external Z80 Card for Amstrad CPC Computers
 
+![CPC External Z80 Card](photo1.jpg)
+
 This is a card for test and development work on the Amstrad CPC computer. The card fits any expansion backplane and relocates the CPC's processor into an external Zero Insertion Force (ZIF) socket. 
 
 The card is intended for development of an alternative FPGA-based CPC processor using existing dev boards, to add performance and additional features while remaining fully Z80 and CPC software compatible.
