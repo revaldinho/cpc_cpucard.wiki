@@ -104,6 +104,10 @@ PCBs for this card can be bought directly from SeeedStudio in packs of 10 for ar
 | SKT_1 | 40 Pin ZIF socket | |
 
 
+## Gallery
+
+![Photo 2](photo2.jpg)
+![Photo 3](photo3.jpg)
 
 
 
